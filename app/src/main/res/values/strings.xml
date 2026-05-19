@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">DhanyaHub</string>
+    <string name="mandi_watch">Mandi Watch</string>
+    <string name="recipe_lab">Recipe Lab</string>
+    <string name="health_benefits">Health Benefits</string>
+    <string name="direct_buy">Direct Buy</string>
+    <string name="search_recipes">Search Millet Recipes…</string>
+    <string name="high">High</string>
+    <string name="low">Low</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="connect_fpo">Connect with local FPO</string>
+    <string name="market_price">Market Price</string>
+    <string name="trend">Trend</string>
+    <string name="switch_language">Change Language</string>
+    <string name="english">English</string>
+    <string name="kannada">ಕನ್ನಡ</string>
+    <string name="navane">Foxtail Millet (Navane)</string>
+    <string name="sajje">Pearl Millet (Sajje)</string>
+    <string name="baragu">Proso Millet (Baragu)</string>
+    <string name="health_fact_navane">Foxtail millet is rich in dietary fiber and has a low glycemic index, making it excellent for diabetics.</string>
+</resources>

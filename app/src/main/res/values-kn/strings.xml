@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">ಧಾನ್ಯಹಬ್</string>
+    <string name="mandi_watch">ಮಾರುಕಟ್ಟೆ ವೀಕ್ಷಣೆ</string>
+    <string name="recipe_lab">ರೆಸಿಪಿ ಲ್ಯಾಬ್</string>
+    <string name="health_benefits">ಆರೋಗ್ಯ ಪ್ರಯೋಜನಗಳು</string>
+    <string name="direct_buy">ನೇರ ಖರೀದಿ</string>
+    <string name="search_recipes">ಸಿರಿಧಾನ್ಯದ ಅಡುಗೆಗಳನ್ನು ಹುಡುಕಿ…</string>
+    <string name="high">ಗರಿಷ್ಠ</string>
+    <string name="low">ಕನಿಷ್ಠ</string>
+    <string name="save">ಉಳಿಸಿ</string>
+    <string name="saved">ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="connect_fpo">ಸ್ಥಳೀಯ FPO ನೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಿ</string>
+    <string name="market_price">ಮಾರುಕಟ್ಟೆ ಬೆಲೆ</string>
+    <string name="trend">ಪ್ರವೃತ್ತಿ</string>
+    <string name="switch_language">ಭಾಷೆ ಬದಲಿಸಿ</string>
+    <string name="english">English</string>
+    <string name="kannada">ಕನ್ನಡ</string>
+    <string name="navane">ನವಣೆ (Foxtail Millet)</string>
+    <string name="sajje">ಸಜ್ಜೆ (Pearl Millet)</string>
+    <string name="baragu">ಬರಗು (Proso Millet)</string>
+    <string name="health_fact_navane">ನವಣೆಯಲ್ಲಿ ನಾರಿನಂಶ ಹೆಚ್ಚಿದ್ದು, ಇದು ಕಡಿಮೆ ಗ್ಲೈಸೆಮಿಕ್ ಇಂಡೆಕ್ಸ್ ಹೊಂದಿದೆ, ಇದು ಮಧುಮೇಹಿಗಳಿಗೆ ಉತ್ತಮವಾಗಿದೆ.</string>
+</resources>
